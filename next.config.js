@@ -14,7 +14,12 @@ const FOLDED_INDUSTRY_PAGES = [
 
 const nextConfig = {
   async redirects() {
-    return FOLDED_INDUSTRY_PAGES.map(([source, destination]) => ({ source, destination, statusCode: 301 }));
+    return [
+      ...FOLDED_INDUSTRY_PAGES,
+      // Dead URLs Google still crawls.
+      ['/home', '/'],
+      ['/contact', '/consultation'],
+    ].map(([source, destination]) => ({ source, destination, statusCode: 301 }));
   },
 };
 
