@@ -12,7 +12,7 @@ import { faqPageNode, graph, JsonLd, serviceNode } from '@/lib/schema';
 // /commercial/interior-remodels; their old URLs redirect in next.config.js.
 
 export const metadata = pageMetadata({
-  title: 'Commercial & Property Management Renovations in Kansas City',
+  title: 'Property Manager Renovations in Kansas City',
   description:
     'Renovation contractor for Kansas City property managers: unit renovations and turns, commercial interior remodels, accessible units, and exterior repairs.',
   path: '/commercial',

@@ -16,7 +16,7 @@ const ESTIMATE_HREF = '/consultation?vertical=residential';
 const FAMILY_ESTIMATE_HREF = '/consultation?vertical=residential&for=family';
 
 export const metadata = pageMetadata({
-  title: 'Aging in Place & Accessibility Remodeling in Kansas City',
+  title: 'Aging in Place Remodeling in Kansas City',
   description:
     'Aging-in-place and accessibility remodeling in Kansas City: safer bathrooms, tub-to-shower conversions, ramps, and wider doorways, for you or a parent.',
   path: PATH,
