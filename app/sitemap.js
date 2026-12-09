@@ -3,7 +3,6 @@ import { RESIDENTIAL_SERVICES } from '@/lib/residentialServices';
 
 export default function sitemap() {
   const baseUrl = 'https://mcloudconstruction.com';
-  const now = new Date();
 
   const routes = [
     { path: '', priority: 1.0, changeFrequency: 'monthly' },
@@ -27,7 +26,6 @@ export default function sitemap() {
 
   return routes.map((route) => ({
     url: `${baseUrl}${route.path}`,
-    lastModified: now,
     changeFrequency: route.changeFrequency,
     priority: route.priority,
   }));
